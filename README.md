@@ -3,11 +3,11 @@
 ---
 
 # 👤 About Me:
-💼 I'm currently working in a military institution.<br>🤝 I'm looking to cooperation with cyber security professionals.<br>👬 I'm looking for help with server-backend development.<br>📚 I'm currently learning JS, html & CSS.<br>💬 Ask me about cyber security; data encryption and decryptions; & also about linux management.<br>
+💼 I'm currently working in a military institution.<br>🤝 I'm looking to cooperation with cyber security professionals.<br>👬 I'm looking for help with server-backend development.<br>💬 Ask me about cyber security; data encryption and decryptions; & also about linux management.<br>
 
 ![](https://komarev.com/ghpvc/?username=Brav0S1X&color=fb4362)<br>[![](https://visitcount.itsvg.in/api?id=Brav0S1X&icon=0&color=0)](https://visitcount.itsvg.in)
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mr.d_bug) [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](https://t.me/mr_D_bugger) [![WhatsApp Badge](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://wa.me/989117335899)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_mr._kia_) [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](https://t.me/mr_D_bugger) [![WhatsApp Badge](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://wa.me/989117335899)
 
 
 # 💻 Skills:
